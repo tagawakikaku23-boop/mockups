@@ -1,0 +1,122 @@
+/* Local scope, price examples and the enquiry sheet */
+.b .copy p b{color:var(--accent);font-size:1.12em;white-space:nowrap}
+.letter p{margin-bottom:1.2vw}
+.quote-line{display:inline-block;margin:0 0 2vw;padding-top:1vw;border-top:1px solid #ffffff70;font-size:clamp(12px,1vw,19px);line-height:1.6}
+.quote-line b{font-size:1.23em}
+.cost-example{padding:.7em .8em;background:var(--pale);color:var(--accent);font-size:.91em}
+.contact-now{margin:1.6em 0;gap:10px}
+.contact-now .cta{padding:0 1em;flex:1}
+#panel .contact-now{margin-top:.8em}
+#panel .contact-now .cta{min-height:48px;font-size:14px}
+.b .casehead .cta{margin-top:1.5em}
+.pickScope,.pickScope .tile,.inquiry>*{min-width:0}
+.pickScope .summary>span{padding:.83em 0;border-bottom-color:var(--line)}
+.tile .facts{display:flex;align-items:center;gap:1.2em;font-variant-numeric:tabular-nums;padding:.7em 0;color:var(--accent)}
+.tile .facts strong{font-size:1.22em}
+.tile .facts span{display:inline;border:0;font-size:.94em;padding:0;font-weight:400;color:var(--ink)}
+.block .price-note,.block .area{font-size:max(13px,.85em);letter-spacing:0;color:#495d77}
+#form{padding:clamp(40px,4vw,80px) 0 var(--gap)}
+#contact .lead,#contact .lead p{margin-bottom:0}
+.inquiry{gap:6%}
+.inquiry .notice{font-size:max(13px,.82em);margin-bottom:1.6em;font-weight:400}
+.inquiry select,.inquiry textarea{margin:.55em 0 1.35em;padding:12px}
+.inquiry fieldset{margin-bottom:1.2em;display:grid;grid-template-columns:1fr 1fr;gap:6px;min-width:0}
+.inquiry fieldset label{padding:7px 10px;gap:8px;font-size:.94em;border:1px solid var(--line)}
+.inquiry fieldset label:has(:checked){border-color:var(--accent);color:var(--accent);background:var(--pale)}
+.inquiry input{flex:none;margin:0;width:19px;height:19px}
+.inquiry #picked{gap:14px;line-height:1.7;margin-bottom:1.5em}
+#picked img{max-width:108px}
+.inquiry form .cta{margin-top:0;width:100%;justify-content:center}
+#review dd{overflow-wrap:anywhere;white-space:pre-line}
+@media(min-width:761px) and (max-width:1040px){
+ .inquiry{grid-template-columns:33% 1fr;gap:4%}
+ .pickScope .summary>span{font-size:16px}
+ .letter .tag,.quote-line{font-size:1.28vw;letter-spacing:0}
+ .quote-line b{font-size:1.16em}
+ .studio .cta,.bare{gap:.4em}
+}
+@media(max-width:760px){
+ .letter p{margin-bottom:10px}
+ .quote-line{padding-top:9px;font-size:clamp(12px,3.27vw,16px);margin:0}
+ .quote-line b{font-size:1.08em}
+ .b .copy p b{font-size:1.02em}
+ .b .hero .copy p{letter-spacing:0}
+ .b .hero .kicker{letter-spacing:.025em}
+ .take #cases{padding:32px 0 36px}
+ .take #cases .lead{margin-bottom:16px}
+ .take #cases .lead p{line-height:1.75}
+ .pickScope{gap:0}
+ .pickScope .tile{display:grid;align-items:center;grid-template-columns:32% auto;gap:4%;border-top:1px solid var(--line);padding:15px 0}
+ .pickScope .tile:last-child{border-bottom:1px solid var(--line)}
+ .pickScope .shot img{aspect-ratio:1.25;object-fit:cover}
+ .pickScope .shot small{display:none}
+ .pickScope .summary>span{border:0;font-size:clamp(15px,4.3vw,20px);padding:0 0 8px}
+ .pickScope .summary svg{width:22px}
+ .tile .facts{gap:.9em;padding:0}
+ .tile .facts span{font-size:13px}
+ .block .price-note{line-height:1.7;font-size:12px}
+ #form{padding-top:24px}
+ .inquiry{gap:18px}
+ .inquiry .tag{margin-bottom:6px}
+ .inquiry h2{font-size:24px;margin-bottom:8px}
+ .inquiry p{line-height:1.65;margin:.4em 0}
+ .inquiry .area{font-size:12px;margin-bottom:0}
+ .inquiry .notice{padding-left:.7em;margin-bottom:1.2em;line-height:1.6;font-size:12px}
+ .inquiry select,.inquiry textarea{padding:10px 6px}
+ .inquiry fieldset label{font-size:13px;letter-spacing:0;padding:7px 6px;gap:6px;min-height:46px}
+ .inquiry #picked{margin-top:-6px;padding:8px;font-size:13px;gap:10px}
+ .inquiry #picked img{max-width:78px}
+ .inquiry fieldset{grid-template-columns:1fr 1.2fr}
+ .inquiry input{width:16px;height:16px}
+ .inquiry #review h3{margin:.4em 0 1em}
+}
+@media(max-width:360px){
+ .inquiry fieldset{grid-template-columns:1fr}
+ .take .pickScope .summary>span{font-size:14px}
+ .b .hero .copy p{font-size:4vw}
+ .b .hero .kicker{font-size:10px}
+ .b .contact-now .cta{font-size:13px;min-width:0;padding:0 4px}
+ .quote-line{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.b *{animation:none!important;transition:none!important}}
+@media(min-width:1100px){
+ .inquiry .notice{margin-bottom:1.2em}
+ .inquiry fieldset{gap:8px}
+ .inquiry select,.inquiry textarea{margin:.45em 0 1em}
+ .inquiry #picked{margin:-.2em 0 1.2em}
+ .inquiry #picked img{max-width:88px}
+ .inquiry #review{padding-top:1em}
+}
+@media(max-width:389px){
+ .take figcaption>span{font-size:10px;letter-spacing:0}
+ .inquiry fieldset label{font-size:12.5px;gap:5px}
+}
+
+/* Show all comparable numbers before asking for a choice. */
+#cost{padding-block:clamp(32px,3.5vw,54px)}
+#cost .lead,#cost .lead p{margin-bottom:0}
+#cost .lead h1{font-size:clamp(30px,3.6vw,68px)}
+#cost .lead :is(h1,h2){margin-bottom:.3em}
+#cost .lead p{max-width:50em}
+#budget{padding-top:clamp(28px,3.2vw,60px)}
+#budget h2{font-size:clamp(25px,2.6vw,46px);margin-bottom:.3em}
+#budget .picks{margin-block:1.2em 1.8em}
+#budget .picks button{display:flex;justify-content:center;flex-wrap:wrap;line-height:1.5;gap:.4em 1.1em;align-items:baseline;padding:20px .3em}
+#budget .picks b{font-size:1.35em}
+#budget .picks small{font-weight:400;font-size:.92em}
+#budget .picks button:hover:not([aria-pressed=true]){background:var(--pale)}
+#budget .picks button:focus-visible{position:relative;outline-offset:-5px}
+#budget .picks [aria-pressed=true]:focus-visible{outline:2px solid white}
+@media(max-width:1090px){
+ #budget .picks button{flex-direction:column;align-items:center;gap:2px;line-height:1.5;padding:11px .2em}
+ #budget .picks button span{font-size:clamp(11px,3.18vw,16px);letter-spacing:0}
+ #budget .picks b{font-size:clamp(18px,4.85vw,23px)}
+ #budget .picks small{font-size:clamp(12px,3.2vw,15px)}
+}
+@media(max-width:760px){
+ #cost .lead p{line-height:1.8}
+ #cost .lead :is(h1,h2){font-size:27px}
+ #cost .lead .tag,#budget .tag{margin-bottom:9px}
+ #budget .picks{margin-bottom:22px}
+}
+@media(max-width:355px){#budget .picks button span{font-size:10px}}

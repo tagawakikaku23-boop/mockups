@@ -1,0 +1,141 @@
+@font-face{font-family:jp;src:url(JP.woff)}@font-face{font-family:jp;src:url(JPBold.woff);font-weight:700}
+@font-face{font-family:min;src:url(Min.woff)}@font-face{font-family:poster;src:url(Anton.woff)}
+@font-face{font-family:book;src:url(Cormorant.woff);font-weight:300 700}
+*{box-sizing:border-box}html{scroll-padding-top:var(--bar,82px)}body{margin:0;font:16px/1.85 jp,sans-serif;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
+.dance{--ink:#151515;--paper:#f8f8f1;--bright:#ff5122;--pale:#eaeae1;--line:#15151545;--display:poster,sans-serif;--title:jp,sans-serif}
+.cake{--ink:#572827;--paper:#fffaf2;--bright:#772d35;--pale:#f3eadd;--line:#71373342;--display:book,serif;--title:min,serif}
+a{color:inherit;text-decoration:none}button,select,textarea{font:inherit;color:inherit;border-radius:0}a,button,summary,select{cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2b86ed;outline-offset:3px}
+img{display:block;width:100%;height:100%;object-fit:cover}figure,dl,h1,h2,p{margin:0}p{line-height:2}p+p{margin-top:1em}small{font-size:13px}
+header,nav,.logo,footer,.direct,.action,button,.text{display:flex;align-items:center}
+header{position:sticky;top:0;z-index:10;height:80px;padding:0 4.8%;gap:3vw;background:var(--paper);border-bottom:1px solid var(--line)}
+.logo{font:400 30px/1 var(--display);white-space:nowrap;margin-right:auto;gap:6px;letter-spacing:-.02em}
+.logo svg{width:42px;height:45px}
+.cake .logo{font:400 24px var(--title);letter-spacing:.08em}
+nav{gap:2.1vw;font-size:14px;font-weight:700}
+.cake nav{font-family:min,serif;font-weight:400;font-size:15px}
+nav a{padding:8px 0;border-bottom:1px solid transparent}nav a:hover,nav a[aria-current]{border-color:currentColor}
+button,.action,.text{width:fit-content;min-height:48px;padding:.65em 1.6em;background:var(--ink);color:var(--paper);border:1px solid transparent;justify-content:center;font:700 15px/1.5 jp;transition:.25s}
+.cake button,.cake .action{background:var(--bright);border-radius:2px;font:400 16px min;letter-spacing:.07em}
+.dance .action,.dance button{border-radius:40px}
+.dance header .reach,.dance .direct button{color:#111;background:var(--bright)}
+a.action:hover,button:hover{opacity:.81;transform:translateY(-2px)}
+.direct{gap:6px}.direct button{padding:.5em 1.2em}.menu{display:none}.text{display:inline-flex;color:inherit;background:none;border-bottom:1px solid;padding:0;margin-left:1em}
+footer{padding:50px 6%;gap:30px;flex-wrap:wrap;background:var(--ink);color:var(--paper)}footer small{width:100%}
+.crumb{padding:20px 6% 0;font-size:14px}.crumb a{text-decoration:underline}
+section:not(#index){padding:clamp(54px,6.2vw,122px) max(7vw,(100vw - 1320px)/2);border-top:1px solid var(--line)}
+.crumb+section{border-top:none!important}
+#picks,#guide,#visit,#promise,#values,#more,#steps,#question,#match{background:var(--pale)}
+.split{display:grid;grid-template-columns:1fr 1.08fr;gap:7vw;align-items:center}
+.heading span,.cards em{font:400 clamp(48px,6vw,112px)/1.1 var(--display);display:block;letter-spacing:-.024em}
+.cake .heading span{font-size:clamp(40px,5vw,100px)}
+.heading h1,.heading h2,dialog h2{font:700 clamp(21px,2vw,36px)/1.56 var(--title);margin:.5em 0}
+.cake .heading h1,.cake .heading h2{font-weight:400;letter-spacing:.09em}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2vw;margin:32px 0}
+.cards a{display:grid;align-content:start;gap:5px}
+figure{overflow:hidden;aspect-ratio:1.48}.split figure{aspect-ratio:1.12}
+.cards em{font-size:clamp(29px,3vw,62px);margin-top:14px}
+.cards span,.cards strong{font-size:14px}.cards b{font-size:19px;font-family:var(--title)}
+.cards img{transition:.65s}.cards a:hover img{transform:scale(1.05)}
+.cake .cards figure{aspect-ratio:1}
+dl{margin:20px 0}dl div{display:grid;grid-template-columns:34% 1fr;gap:10px;border-top:1px solid var(--line);padding:16px 0}dd{margin:0}dt{font-weight:700}
+section:not(#index) .action,#contact button,#review button{margin-top:24px;display:inline-flex;margin-right:8px}
+details{border-top:1px solid var(--line);padding:13px 0}summary{padding:6px 0;font-weight:700}details p{margin-top:12px}
+#form .split{align-items:start}label{display:block;font-weight:700;margin:16px 0}
+select,textarea{display:block;width:100%;margin-top:6px;padding:12px 16px;background:white;border:1px solid var(--line);font-size:16px;font-weight:400}
+select{appearance:none;padding-right:38px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='12'%3E%3Cpath d='m2 2 7 7 7-7' stroke='%23333' fill='none' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center}
+#review p{white-space:pre-line}dialog{border:0;width:min(90vw,480px);padding:32px;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#0009}dialog button{margin-top:24px}
+#cases>figure{max-width:640px;margin:24px 0}
+.select{display:flex;gap:6px;flex-wrap:wrap}
+.select button{min-height:44px;padding:.6em 1.1em;font-size:14px;border:1px solid var(--ink);color:var(--ink);background:none}
+.select button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.outcome{display:block;border-top:1px solid var(--line);padding:16px 0 0;margin-top:20px}
+.outcome span{display:block;font:700 20px var(--title);text-decoration:underline;text-underline-offset:5px}
+.outcome small{display:block;font-size:14px;margin-top:6px}
+#index{overflow:hidden}.poster{position:relative;isolation:isolate;display:grid;align-items:center}
+.herocopy{position:relative;z-index:1}.herocopy small{letter-spacing:.16em;font:bold 13px Arial,sans-serif}
+.heroart{position:relative}.heroart img{position:absolute;inset:0}
+.dance .poster{grid-template-columns:45% 55%;min-height:clamp(530px,47vw,850px)}
+.dance .herocopy{padding:6% 0 7% 11%}.dance h1{font-weight:700}
+.dance .poster h1{font:400 11vw/.99 poster;letter-spacing:-.035em;margin:.16em 0;white-space:nowrap}
+.herocopy b{display:block;font-size:clamp(18px,1.65vw,32px)}.herocopy .action{margin-top:1.6em;min-width:200px}
+.dance .heroart{align-self:stretch}
+.strip{background:var(--ink);color:var(--paper);font:400 32px/1.8 poster;white-space:nowrap;word-spacing:.5em;overflow:hidden;letter-spacing:.015em}
+.dance.ume .herocopy{padding-left:14%}.ume .heroart{margin:5% 9% 5% 0}
+.dance.ume .action{background:var(--bright);color:black}
+.dance.take .poster{background:var(--bright);grid-template-columns:51% 49%}
+.dance.take h1 i{font-style:normal;color:var(--paper)}
+.dance.take .poster h1{font-size:10.8vw}
+.dance.take .heroart{clip-path:polygon(17% 0,100% 0,100% 100%,0% 100%)}
+.sticker{position:absolute;right:9%;bottom:8%;display:grid;place-content:center;text-align:center;background:#e2ff51;transform:rotate(11deg);border-radius:100%;width:12vw;aspect-ratio:1;font:400 2.9vw/1.06 poster;border:3px solid}
+.dance.matsu .poster{background:#121212;color:var(--paper);grid-template-columns:40% 60%;min-height:clamp(490px,42vw,900px)}
+.dance.matsu .herocopy{padding:6% 0 7% 13%}
+.dance.matsu .poster h1{font-size:10.3vw;line-height:.966;color:var(--bright);transform:skew(-8deg);margin-left:2%}
+.dance.matsu .heroart{margin:4% 7% 4% 4%;transform:rotate(-2deg)}
+.disc{position:absolute;width:41%;left:-17%;bottom:5%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#1119 0 1px,#5555 2px 3px),conic-gradient(#111,#444 16%,#080808 27%,#111 48%,#444 60%,#111 80%);box-shadow:4px 8px 20px #0006;display:grid;place-items:center}
+.disc div{width:48%;aspect-ratio:1;border-radius:50%;display:grid;justify-items:center;align-content:center;gap:.55vw;background:#d7ff41;color:#111;transform:rotate(-17deg)}
+.disc b{font:400 2vw/1 poster}.disc small{font:bold .65vw Arial}.disc i{width:.9vw;aspect-ratio:1;background:#111;border-radius:50%}
+.deck{padding:22px 5%;display:flex;align-items:center;gap:3vw;background:var(--bright);color:#111}.deck>b{font-size:1.45vw}.deck .outcome{border-top:none;margin:0 0 0 auto;padding:0 0 0 3vw;border-left:1px solid}
+.cake .poster{min-height:clamp(550px,49vw,900px);grid-template-columns:44% 56%;padding:3.5vw 5vw 4.5vw}
+.cake .herocopy{text-align:center}.cake .herocopy small{font:400 13px Georgia;letter-spacing:.23em}
+.script{font:400 9vw/1 book;margin:.18em 0 .27em;letter-spacing:-.06em}
+.cake .poster h1{font:400 clamp(26px,2.5vw,50px)/1.75 min;letter-spacing:.14em}
+.cake .herocopy .action{margin:2.2em auto 0}
+.cake .heroart{align-self:stretch}.cake .heroart img{object-position:54% center}
+.cake .caption{position:absolute;bottom:-32px;right:0;letter-spacing:.1em;font:14px min}
+.cake.ume .poster{padding:0;grid-template-columns:40% 60%}.cake.ume .heroart{margin:0}.cake.ume .script{font-size:7.6vw}
+.cake.take .poster{grid-template-columns:56% 44%}.cake.take .heroart{grid-column:1;grid-row:1}.cake.take .herocopy{grid-column:2}
+.cake.take .heroart img{border-radius:48% 48% 0 0/37% 37% 0 0}
+.cake.matsu .poster{background:#f7efe3;padding:4.5vw 6%;grid-template-columns:46% 54%}
+.cake.matsu .herocopy{text-align:left}.cake.matsu .heroart{margin:0 0 0 3%}
+.cake.matsu .heroart:before{content:"";position:absolute;inset:-13px 13px 13px -13px;border:1px solid #935551}
+.cake.matsu .script{font-size:7.5vw}.cake.matsu .herocopy p{margin:1.4em 0 .8em;font:16px min}
+.cake .outcome{width:90%;line-height:1.2}.cake .outcome span{font-weight:400}
+@media(max-width:1100px){
+ header{gap:12px}.menu{display:flex!important;padding:0 .5em!important;min-height:44px;font:700 13px jp!important;background:transparent!important;color:inherit!important}
+ header nav{display:none}nav.on{position:absolute;top:100%;left:0;right:0;display:grid;gap:0;padding:12px 6% 24px;background:var(--paper);box-shadow:0 12px 14px #0002}
+ nav.on a{padding:12px 0;border-bottom:1px solid var(--line)}.deck{gap:14px;padding:20px 3%}.deck>b{font-size:16px}
+ .deck .select button{padding:.5em .78em}.deck .outcome span{font-size:17px}
+ .cake .poster{padding-bottom:58px}.cake.matsu .poster{padding:42px 4% 60px}.cake .select button{padding:.6em .65em}
+}
+@media(max-width:820px){
+ html{scroll-padding-top:66px}header{height:64px;padding:0 4%;gap:6px}.logo{font-size:23px;gap:3px}.logo svg{width:30px;height:36px}.cake .logo{font-size:18px;letter-spacing:.02em}
+ header .action,header .direct button{min-height:44px;font:700 13px jp!important;padding:0 .8em!important;letter-spacing:0!important}
+ header .direct{gap:3px}.menu{padding:0 .25em!important;font-size:12px!important}
+ .split,.cards{grid-template-columns:1fr;gap:28px}.cards{gap:42px}.heading span{font-size:clamp(44px,11vw,62px)}
+ .cards em{font-size:34px}.cards figure,.split figure{aspect-ratio:1.48!important}
+ section:not(#index){padding:50px 6%}dl div{grid-template-columns:31% 1fr;font-size:15px}dt{font-size:14px}
+ footer{gap:18px}footer nav{flex-wrap:wrap;gap:5px 20px}footer small{line-height:1.9}
+ .poster{display:flex!important;flex-direction:column;min-height:0!important;align-items:stretch}
+ .dance .poster h1{font-size:21vw;margin:.12em 0}.dance .herocopy{padding:32px 6%!important}
+ .herocopy b{font-size:17px}.herocopy small{font-size:12px}.herocopy .action{min-width:0;margin-top:18px}
+ .dance .heroart{height:58vw;margin:0}.dance.ume .heroart{margin:0 6% 6%}
+ .dance.ume h1 br{display:none}.dance.ume .poster h1{font-size:19vw}
+ .dance.take .poster h1{font-size:19vw}.dance.take .heroart{clip-path:polygon(0% 12%,100% 0,100% 100%,0% 100%);height:66vw;margin-top:-24px}
+ .sticker{width:24vw;font-size:6vw;right:5%;border-width:2px}.strip{font-size:24px}
+ .dance.matsu .poster h1{font-size:20vw;margin-bottom:.23em}.dance.matsu .herocopy{padding-bottom:18px!important}
+ .dance.matsu .heroart{margin:0 5% 6%;height:44vw}.disc{width:43%;left:auto;right:-1%;top:-112%;bottom:auto}
+ .disc b{font-size:4.1vw}.disc small{font-size:1.45vw}.disc div{gap:1.4vw}.disc i{width:2vw}
+ .deck{display:grid;gap:9px;padding:19px 6%}.deck .outcome{margin:0;padding:0;border:none}.deck .outcome small{margin-top:1px}
+ .select button{font-size:14px;padding:.6em .75em}
+ .cake .poster{padding:0 6% 32px!important;gap:0}.cake .heroart{order:-1;height:73vw;max-height:475px;margin:0 -7%}
+ .cake.ume .heroart{margin:0 -7%}.cake .herocopy{padding-top:26px}
+ .cake .script,.cake.ume .script{font-size:18vw;margin:.1em 0 .2em}
+ .cake .herocopy small{font-size:12px}.cake .poster h1{font-size:24px;line-height:1.6}
+ .cake .herocopy .action{margin-top:22px}.cake.take .heroart{margin:23px 0 12px;height:78vw}
+ .cake .caption{font-size:12px;bottom:-24px}.cake.take .herocopy{padding-top:32px}
+ .cake.matsu .heroart{margin:28px 0 8px 9px;height:62vw}.cake.matsu .heroart:before{inset:-9px 9px 9px -9px}
+ .cake.matsu .script{font-size:15vw}.cake.matsu .herocopy p{margin:16px 0 10px}
+ .cake.matsu .outcome{width:100%;padding-top:12px;margin-top:12px}.cake.matsu .outcome span{font-size:18px}
+ .cake .select{gap:4px}.cake .select button{padding:.45em .65em;letter-spacing:0;font-size:14px}
+}
+@media(max-width:390px){header{padding-inline:2.8%;gap:4px}.cake .logo{font-size:16px}.logo svg{width:24px}.logo{font-size:21px}.direct button{padding-inline:.6em!important}.action.reach,.direct button{font-size:12px!important;padding-inline:.65em!important}.select button{font-size:13px!important;padding-inline:.6em!important}.menu{font-size:12px!important}.herocopy b{font-size:16px}}
+@keyframes hit{0%{opacity:0;translate:-7vw 0}70%{translate:1vw 0}100%{translate:0 0}}
+@keyframes spin{to{transform:rotate(343deg)}}
+@keyframes sway{from{opacity:.55;scale:1.045}to{opacity:1;scale:1}}
+@keyframes paper{from{opacity:0;translate:0 20px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:no-preference){
+ .dance .poster h1{animation:hit .56s both}.dance .herocopy b{animation:hit .56s .14s both}.dance .poster img{animation:sway .75s both}
+ .dance.take .sticker{animation:hit .58s .22s both}.disc div{animation:spin 4.3s ease-in-out 1}
+ .cake .heroart img{animation:sway 1.5s ease-out}.cake .script{animation:paper .93s both}.cake h1{animation:paper .93s .16s both}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
